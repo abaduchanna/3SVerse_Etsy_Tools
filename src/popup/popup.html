@@ -28,7 +28,7 @@
     </header>
 
     <main class="content">
-      <button id="btn-open-dashboard" class="btn btn-dark dashboard-launch" type="button">Open full Etsy dashboard</button>
+      <button id="btn-open-dashboard" class="btn btn-dark dashboard-launch" type="button" title="Open full Etsy dashboard">Open full Etsy dashboard</button>
       <!-- Result hero: report + resume (status-first) -->
       <section class="panel result-hero" id="result-hero" hidden>
         <div class="result-hero-head">
@@ -40,17 +40,17 @@
         </div>
         <p id="result-meta" class="result-meta"></p>
         <div class="result-actions">
-          <button id="btn-view-report" class="btn btn-dark" type="button">View report</button>
-          <button id="btn-download-report" class="btn btn-ghost" type="button">Download</button>
+          <button id="btn-view-report" class="btn btn-dark" type="button" title="View report">View report</button>
+          <button id="btn-download-report" class="btn btn-ghost" type="button" title="Download">Download</button>
         </div>
         <div id="result-resume" class="result-resume" hidden>
           <p id="result-resume-msg" class="result-resume-msg"></p>
           <div class="result-resume-btns">
-            <button id="btn-resume" class="btn btn-sm btn-dark" type="button">Resume research</button>
-            <button id="btn-resume-dismiss" class="btn btn-sm btn-ghost" type="button">Dismiss</button>
+            <button id="btn-resume" class="btn btn-sm btn-dark" type="button" title="Resume research">Resume research</button>
+            <button id="btn-resume-dismiss" class="btn btn-sm btn-ghost" type="button" title="Dismiss">Dismiss</button>
           </div>
         </div>
-        <button id="btn-run-again" class="btn btn-ghost btn-run-again" type="button">Run again with same keyword</button>
+        <button id="btn-run-again" class="btn btn-ghost btn-run-again" type="button" title="Run again with same keyword">Run again with same keyword</button>
         <div id="report-history" class="report-history" style="display:none"></div>
       </section>
 
@@ -64,20 +64,20 @@
           <span id="progress-count"></span>
           <span id="progress-left"></span>
         </div>
-        <button id="btn-stop" class="btn btn-stop" type="button">Stop</button>
+        <button id="btn-stop" class="btn btn-stop" type="button" title="Stop">Stop</button>
 
         <div id="stop-sheet" class="stop-sheet" hidden>
           <p class="stop-sheet-msg"><strong>Stop research?</strong> 3SVerse Etsy Tools will finish the current page, then save a partial report from whatever is complete.</p>
           <div class="stop-sheet-btns">
-            <button id="btn-stop-report" class="btn btn-sm btn-dark" type="button">Stop &amp; save report</button>
-            <button id="btn-stop-discard" class="btn btn-sm btn-ghost" type="button">Stop without report</button>
-            <button id="btn-stop-cancel" class="btn btn-sm btn-ghost" type="button">Cancel</button>
+            <button id="btn-stop-report" class="btn btn-sm btn-dark" type="button" title="Stop &amp;amp; save report">Stop &amp; save report</button>
+            <button id="btn-stop-discard" class="btn btn-sm btn-ghost" type="button" title="Stop without report">Stop without report</button>
+            <button id="btn-stop-cancel" class="btn btn-sm btn-ghost" type="button" title="Cancel">Cancel</button>
           </div>
         </div>
 
         <div class="mini-log-wrap">
           <div id="mini-log" class="mini-log"></div>
-          <button id="btn-expand-log" class="btn btn-ghost btn-tiny btn-expand-log" type="button">Show full log</button>
+          <button id="btn-expand-log" class="btn btn-ghost btn-tiny btn-expand-log" type="button" title="Show full log">Show full log</button>
         </div>
       </section>
 
@@ -94,11 +94,11 @@
         </div>
         <div class="seg" id="product-type-seg"
              title="Digital = downloads. Physical = shipped goods. Any = no filter.">
-          <label><input type="radio" name="ptype" value="digital"><span>Digital</span></label>
-          <label><input type="radio" name="ptype" value="physical"><span>Physical</span></label>
-          <label><input type="radio" name="ptype" value="any" checked><span>Any</span></label>
+          <label><input type="radio" name="ptype" value="digital" title="digital"><span>Digital</span></label>
+          <label><input type="radio" name="ptype" value="physical" title="physical"><span>Physical</span></label>
+          <label><input type="radio" name="ptype" value="any" checked title="any"><span>Any</span></label>
         </div>
-        <select id="select-product-type" class="visually-hidden" tabindex="-1" aria-hidden="true">
+        <select id="select-product-type" class="visually-hidden" tabindex="-1" aria-hidden="true" title="select-product-type">
           <option value="digital">Digital</option>
           <option value="physical">Physical</option>
           <option value="any" selected>Any (no filter)</option>
@@ -107,12 +107,12 @@
         <div id="confirm-inline" class="confirm-inline" style="display:none">
           <span id="confirm-msg" class="confirm-msg"></span>
           <div class="confirm-btns">
-            <button id="btn-confirm-yes" class="btn btn-sm btn-dark" type="button">Yes, run again</button>
-            <button id="btn-confirm-no" class="btn btn-sm btn-ghost" type="button">Cancel</button>
+            <button id="btn-confirm-yes" class="btn btn-sm btn-dark" type="button" title="Yes, run again">Yes, run again</button>
+            <button id="btn-confirm-no" class="btn btn-sm btn-ghost" type="button" title="Cancel">Cancel</button>
           </div>
         </div>
 
-        <button id="btn-full-pipeline" class="btn btn-cta">
+        <button id="btn-full-pipeline" class="btn btn-cta" title="Run full research">
           <span class="btn-cta-label">Run full research</span>
           <svg class="cta-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -143,22 +143,22 @@
           <div class="steps-wrap">
             <div class="panel-title">Run one step only</div>
             <div class="step-buttons">
-              <button class="btn btn-step" data-step="1" type="button">
+              <button class="btn btn-step" data-step="1" type="button" title="01 Discover Keywords">
                 <span class="step-idx">01</span>
                 <em>Discover</em>
                 <span class="s-label">Keywords</span>
               </button>
-              <button class="btn btn-step" data-step="2" type="button">
+              <button class="btn btn-step" data-step="2" type="button" title="02 Capture Snapshots">
                 <span class="step-idx">02</span>
                 <em>Capture</em>
                 <span class="s-label">Snapshots</span>
               </button>
-              <button class="btn btn-step" data-step="3" type="button">
+              <button class="btn btn-step" data-step="3" type="button" title="03 Audit Listings">
                 <span class="step-idx">03</span>
                 <em>Audit</em>
                 <span class="s-label">Listings</span>
               </button>
-              <button class="btn btn-step" data-step="4" type="button">
+              <button class="btn btn-step" data-step="4" type="button" title="04 Score Report">
                 <span class="step-idx">04</span>
                 <em>Score</em>
                 <span class="s-label">Report</span>
@@ -236,7 +236,7 @@
               </div>
 
               <div class="set-actions">
-                <button id="btn-save-settings" class="btn btn-dark" type="button">Save settings</button>
+                <button id="btn-save-settings" class="btn btn-dark" type="button" title="Save settings">Save settings</button>
                 <button id="btn-reset-settings" class="btn btn-ghost" type="button"
                         title="Restore defaults. Press Save to apply.">Reset defaults</button>
               </div>
@@ -256,5 +256,6 @@
   </div>
 
   <script src="popup.js"></script>
+<script src="ui_tooltips.js" defer></script>
 </body>
 </html>
