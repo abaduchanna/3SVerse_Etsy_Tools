@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "3SVerse Etsy Tools",
   "short_name": "Etsy Tools",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Open-source Etsy research suite: keywords, products, shops, listing audits, tags, profit and tracking.",
   "author": "3SVerse",
   "homepage_url": "https://github.com/abaduchanna/3SVerse_Etsy_Tools",
