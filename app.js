@@ -1,4 +1,4 @@
-/* 3SVerse Etsy Tools v1.0.0 — app.js
+/* TagTickler v1.0.0 — app.js
    Original open-source toolkit (MIT). All scores are LOCAL heuristics.
    No external APIs, no tracking, no data leaves this page. */
 "use strict";

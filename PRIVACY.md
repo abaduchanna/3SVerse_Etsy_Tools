@@ -1,8 +1,8 @@
-# Privacy Policy — 3SVerse Etsy Tools
+# Privacy Policy — TagTickler
 
 **Last updated:** October 19, 2026
 
-3SVerse Etsy Tools is a local-first Chrome extension. It does not require a 3SVerse account, sell data, load remote code, or send analytics or telemetry.
+TagTickler is a local-first Chrome extension. It does not require a 3SVerse account, sell data, load remote code, or send analytics or telemetry.
 
 ## Local data
 
@@ -33,4 +33,4 @@ Etsy, eRank, Alura, and EHunt are independent services governed by their own ter
 
 ## Contact
 
-Open an issue at [github.com/abaduchanna/3SVerse_Etsy_Tools](https://github.com/abaduchanna/3SVerse_Etsy_Tools).
+Open an issue at [github.com/abaduchanna/TagTickler](https://github.com/abaduchanna/TagTickler).

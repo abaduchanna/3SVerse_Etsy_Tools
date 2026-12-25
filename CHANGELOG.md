@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 — 2026-12-24
+
+- New name: **TagTickler** (was 3SVerse Etsy Tools). Saved research and settings stay as they are.
+
 ## 2.0.0 — 2026-10-19
 
 - Rebranded as **3SVerse Etsy Tools**

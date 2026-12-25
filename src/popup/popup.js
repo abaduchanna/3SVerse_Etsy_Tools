@@ -806,7 +806,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           const url = URL.createObjectURL(blob);
           const a = document.createElement('a');
           a.href = url;
-          a.download = lastReport.filename || '3sverse_etsy_tools_report.html';
+          a.download = lastReport.filename || 'tagtickler_report.html';
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
@@ -845,7 +845,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `3sverse-etsy-tools-logs-${stamp}.json`;
+      a.download = `tagtickler-logs-${stamp}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);

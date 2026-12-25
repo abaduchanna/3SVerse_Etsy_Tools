@@ -1,0 +1,33 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check scripts and manifest
+        run: |
+          python3 -m json.tool manifest.json > /dev/null
+          for f in $(find src -name '*.js'); do cp "$f" /tmp/check.mjs; node --check /tmp/check.mjs; done
+      - name: Build the zip
+        run: |
+          VERSION=$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          zip -r "tagtickler-$VERSION.zip" manifest.json icons src
+      - name: Publish the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_REF_NAME" = "v$VERSION"
+          gh release create "$GITHUB_REF_NAME" "tagtickler-$VERSION.zip" --latest --title "TagTickler $VERSION" --notes "3SVerse Etsy Tools is now called **TagTickler**. Same tools, same local-first privacy.
+
+          To update an unpacked copy, replace the files in the folder you loaded and press Reload in chrome://extensions. Your saved research stays when the folder stays the same; a different folder starts empty."

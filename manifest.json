@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "3SVerse Etsy Tools",
-  "short_name": "Etsy Tools",
-  "version": "2.0.1",
+  "name": "TagTickler",
+  "short_name": "TagTickler",
+  "version": "2.1.0",
   "description": "Open-source Etsy research suite: keywords, products, shops, listing audits, tags, profit and tracking.",
   "author": "3SVerse",
-  "homepage_url": "https://github.com/abaduchanna/3SVerse_Etsy_Tools",
+  "homepage_url": "https://github.com/abaduchanna/TagTickler",
   "minimum_chrome_version": "114",
   "permissions": [
     "storage",
@@ -45,7 +45,7 @@
   ],
   "action": {
     "default_popup": "src/popup/popup.html",
-    "default_title": "3SVerse Etsy Tools",
+    "default_title": "TagTickler",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",

@@ -406,7 +406,7 @@ function bindEvents() {
     await saveTrackers(); renderTrackers();
   });
   document.querySelectorAll('.table-filter').forEach((input) => input.addEventListener('input', () => { const q = input.value.toLowerCase(); document.querySelectorAll(`#${input.dataset.table} tbody tr`).forEach((row) => { row.hidden = !row.textContent.toLowerCase().includes(q); }); }));
-  $('export-json').addEventListener('click', () => download(`3sverse-etsy-tools-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(cache.raw, null, 2), 'application/json'));
+  $('export-json').addEventListener('click', () => download(`tagtickler-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(cache.raw, null, 2), 'application/json'));
   $('export-products').addEventListener('click', () => download('etsy-products.csv', csv(cache.tables.listings || [], [['Title', 'title'], ['URL', 'listing_url'], ['Price', 'price'], ['Reviews', 'reviews_count'], ['Shop', 'shop_name']]), 'text/csv'));
   $('export-keywords').addEventListener('click', () => download('etsy-keywords.csv', csv(cache.tables.keywords || [], [['Keyword', 'keyword_text'], ['Searches', 'avg_searches'], ['Clicks', 'avg_clicks'], ['CTR', 'avg_ctr'], ['Competition', 'competition'], ['Score', 'opportunity_score']]), 'text/csv'));
   $('clear-data').addEventListener('click', async () => { if (!confirm('Clear all locally stored Etsy research and reports? Export first.')) return; try { await send({ action: 'clearAllData' }); await loadData(); toast('Research data cleared'); } catch (e) { toast(e.message, true); } });

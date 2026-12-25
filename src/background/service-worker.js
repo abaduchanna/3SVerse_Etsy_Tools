@@ -353,7 +353,7 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
         try {
           await chrome.downloads.download({
             url,
-            filename: lastReport.filename || '3sverse_etsy_tools_report.html',
+            filename: lastReport.filename || 'tagtickler_report.html',
             saveAs: false,
           });
           sendResponse({ ok: true });

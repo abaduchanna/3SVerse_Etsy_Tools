@@ -1,4 +1,4 @@
-/* 3SVerse Etsy Tools v1.0.0 — extra.js
+/* TagTickler v1.0.0 — extra.js
    Fee calculator, listing grader, trend buzz. Original work, MIT. */
 "use strict";
 

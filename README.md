@@ -1,4 +1,6 @@
-# 3SVerse Etsy Tools
+# TagTickler
+
+Formerly 3SVerse Etsy Tools.
 
 Open-source, local-first Etsy research suite. It combines public-data workflows commonly found in Alura, eRank, and EHunt without copying their source code, branding, private APIs, or proprietary datasets.
 
@@ -23,7 +25,7 @@ Open-source, local-first Etsy research suite. It combines public-data workflows 
 2. Open `chrome://extensions` in Chrome, Edge, Brave, or another Chromium browser.
 3. Enable **Developer mode**.
 4. Choose **Load unpacked** and select this repository folder.
-5. Pin **3SVerse Etsy Tools** and open its dashboard.
+5. Pin **TagTickler** and open its dashboard.
 
 ## Offline mini toolkit
 
